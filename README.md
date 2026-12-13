@@ -1,0 +1,2 @@
+# simulasi
+hanya permainan gabut
